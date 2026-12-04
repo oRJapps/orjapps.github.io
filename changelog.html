@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a4d">
+  <title>更新履歴｜お絵かき合体</title>
+  <meta name="description" content="お絵かき合体のゲームとサイトの更新履歴です。新しいモード、お題、直した不具合をのせています。">
+  <link rel="canonical" href="https://orjapps.github.io/changelog.html">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="更新履歴｜お絵かき合体">
+  <meta property="og:description" content="お絵かき合体のゲームとサイトの更新履歴です。新しいモード、お題、直した不具合をのせています。">
+  <meta property="og:image" content="https://orjapps.github.io/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8338438534448459"
+     crossorigin="anonymous"></script>
+  <style>
+    :root { --ink: #1a1f3c; --gold: #ffc928; --pink: #ff5d8f; --sky: #3ec5ff; --green: #3ddc84; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101a4d; color: #fff; font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif; font-weight: 500; line-height: 1.8; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 40px; }
+    h1 { font-family: "Mochiy Pop One", sans-serif; font-weight: 400; font-size: clamp(30px, 9vw, 56px); text-align: center; margin: 12px 0 4px; color: var(--gold); text-shadow: 0 4px 0 var(--ink); }
+    h2 { font-family: "Mochiy Pop One", sans-serif; font-weight: 400; font-size: 22px; color: var(--gold); margin: 32px 0 8px; }
+    p, li { font-size: 16px; }
+    a { color: var(--sky); }
+    .lead { text-align: center; font-size: 18px; font-weight: 700; }
+    .icon { display: block; width: 120px; height: 120px; margin: 0 auto; }
+    .play { display: block; width: fit-content; margin: 20px auto; padding: 14px 36px; background: var(--gold); color: var(--ink); font-family: "Mochiy Pop One", sans-serif; font-size: 24px; text-decoration: none; border: 4px solid var(--ink); border-radius: 18px; box-shadow: 0 6px 0 var(--ink); }
+    .box { background: #fff; color: var(--ink); border: 4px solid var(--ink); border-radius: 16px; padding: 12px 18px; margin: 12px 0; }
+    .box h3 { margin: 4px 0; font-size: 18px; }
+    .box p { margin: 4px 0; }
+    .shot { display: block; width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 16px; margin: 16px 0; }
+    .hero { background: #1b2a6b; border: 4px solid var(--ink); border-radius: 20px; padding: 14px 12px 16px; margin: 12px 0 8px; text-align: center; }
+    .hero h1 { font-size: clamp(18px, 5.1vw, 38px); margin: 4px 0; }
+    .hero .site { font-family: "Mochiy Pop One", sans-serif; font-size: 16px; margin: 0; }
+    .hero .lead { font-size: 15px; margin: 0 0 10px; }
+    .game { display: block; width: 100%; max-width: 430px; height: min(84vh, 780px); min-height: 520px; margin: 0 auto; border: 4px solid var(--ink); border-radius: 18px; background: #101a4d; }
+    .full { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 20px; background: #fff; color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; border: 3px solid var(--ink); border-radius: 14px; box-shadow: 0 4px 0 var(--ink); }
+    .tag { display: inline-block; background: var(--gold); color: var(--ink); font-size: 13px; font-weight: 700; padding: 0 12px; border-radius: 999px; }
+    .box ul, .box ol { margin: 4px 0; padding-left: 22px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0; padding: 0; list-style: none; }
+    .toc a { display: block; background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; padding: 2px 12px; border: 3px solid var(--ink); border-radius: 999px; }
+    .ad { margin: 28px 0 0; text-align: center; }
+    .ad iframe { display: block; margin: 0 auto; border: 0; }
+    .ad[hidden] { display: none; }
+    .ad small { display: block; font-size: 12px; color: #cfd6f6; }
+    footer { text-align: center; font-size: 14px; padding: 24px 16px; color: #cfd6f6; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>更新履歴</h1>
+    <p>「お絵かき合体」のゲームと、このサイトの変更を、新しい順にのせています。遊んだ人の声をもとに、少しずつ直しています。ご意見は<a href="about.html#contact">お問い合わせ</a>からどうぞ。</p>
+
+    <h2>2026年12月4日</h2>
+    <ul>
+      <li>ゲームの画面から Google の広告を外しました。絵を描く画面が見やすくなりました。</li>
+      <li>「運営者情報」「更新履歴」のページと、お問い合わせフォームを追加しました。</li>
+    </ul>
+
+    <h2>2026年11月26日</h2>
+    <ul>
+      <li>遊び方のページの中で、そのままゲームを遊べるようにしました。</li>
+      <li>広告の大きさが画面からはみ出さないように直しました。</li>
+    </ul>
+
+    <h2>2026年11月25日</h2>
+    <ul>
+      <li>スマートフォンとタブレットで、絵を描く画面が1画面に収まるようにしました。スクロールせずに描けます。</li>
+      <li>スマートフォンで、絵を描く場所を大きくしました。</li>
+      <li>くわしい「遊び方」のページを公開しました。</li>
+    </ul>
+
+    <h2>2026年11月20日</h2>
+    <ul>
+      <li>このサイトのトップページと、プライバシーポリシーを公開しました。</li>
+    </ul>
+
+    <h2>2026年11月19日</h2>
+    <ul>
+      <li>フレンドの部屋に「お絵かき（お題決め）」と「絵しりとり」のモードを追加しました。</li>
+      <li>1台のスマホやパソコンを順番に回して遊ぶ「みんなで」モードを追加しました。</li>
+      <li>お手本なしで描く難易度「激辛」を追加しました。</li>
+      <li>初級では、描いているあいだもお手本の色が見えるようにしました。</li>
+      <li>ペンの色を、色えんぴつのような12色にしました。</li>
+      <li>となりの絵とのつなぎめに、目じるしの丸を2つずつ出すようにしました。</li>
+    </ul>
+
+    <h2>2026年11月18日</h2>
+    <ul>
+      <li>合体スコアを「つながり」「カラフルさ」「描きこみ」「バランス」の4つから出すようにしました。難易度ごとに、重みを変えています。</li>
+      <li>合体するとき、描いたとおりの位置にそのまま並べるようにしました。</li>
+    </ul>
+
+    <h2>2026年11月17日</h2>
+    <ul>
+      <li>だれがどのパートを描くかを、毎回ランダムに決めるようにしました。同じ形が続きすぎないようにしています。</li>
+      <li>90点以上で花火、100点で特別な演出が出るようにしました。</li>
+      <li>お手本を、最初の2秒だけシルエットで見せるようにしました。</li>
+    </ul>
+
+    <h2>2026年11月16日</h2>
+    <ul>
+      <li>お題を300種類に増やしました。帽子をかぶった動物のような、組み合わせのお題もあります。</li>
+      <li>5人まで遊べるようにしました。部屋は、4けたの数字のカギで作ります。</li>
+      <li>ぬりつぶしの道具と、お題ごとのお手本の絵を追加しました。</li>
+      <li>1人で遊ぶ「シングル」で、CPU が相手のパートを描くようにしました。</li>
+      <li>部屋の通信が切れることがある不具合を直しました。</li>
+    </ul>
+
+    <h2>2026年11月14日</h2>
+    <ul>
+      <li>「お絵かき合体」を公開しました。</li>
+      <li>できた絵を画像で保存したり、X でシェアしたりできるようにしました。</li>
+    </ul>
+  </main>
+  <footer>
+    <a href="./">トップ</a>　|　<a href="guide.html">遊び方</a>　|　<a href="changelog.html">更新履歴</a>　|　<a href="about.html">運営者情報</a>　|　<a href="privacy.html">プライバシーポリシー</a>　|　<a href="https://x.com/BG_boldgenesis" target="_blank" rel="noopener noreferrer">X（BG）</a><br>
+    &copy; 2026 BG All Rights Reserved.
+  </footer>
+</body>
+</html>
