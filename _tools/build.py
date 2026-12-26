@@ -41,6 +41,7 @@ EXTRA = '''    /* extra：メニュー、記事、お題ずかん（_tools/build
     .tbl th { background: var(--gold); }
     .tbl td:first-child, .tbl th:first-child { text-align: left; }
     h3.sub { font-size: 18px; margin: 20px 0 4px; }
+    footer a { white-space: nowrap; } /* リンクの文字が、語の途中で折り返さないように */
 '''
 
 def frame(page_html, cur):
@@ -71,9 +72,10 @@ if __name__ == '__main__':
     for f in ['index.html', 'guide.html', 'about.html', 'changelog.html', 'privacy.html']:
         wr(f, frame(rd(f), './' if f == 'index.html' else f))
     today = datetime.date.today().isoformat()
+    GAME_DATE = '2026-12-16'  # ゲーム本体（oekaki-gattai/）を最後に変えた日。ゲームを変えたら、ここも直す
     urls = ['', 'guide.html', 'play.html', 'tips.html', 'score.html', 'topics.html', 'shiritori.html', 'faq.html', 'oekaki-gattai/', 'changelog.html', 'about.html', 'privacy.html',
             # 同じサイトにある別のゲーム（nagisa-no-bouken）のページ（消さないように、ここに入れておく）
             'nagisa-no-bouken/', 'nagisa-no-bouken/guide.html', 'nagisa-no-bouken/changelog.html', 'nagisa-no-bouken/about.html', 'nagisa-no-bouken/privacy.html']
     wr('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-       + ''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (SITE, u, today) for u in urls) + '</urlset>\n')
+       + ''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (SITE, u, GAME_DATE if u == 'oekaki-gattai/' else today) for u in urls) + '</urlset>\n')
     print('made', made, 'sitemap', len(urls))
