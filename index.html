@@ -54,9 +54,30 @@
     .ad[hidden] { display: none; }
     .ad small { display: block; font-size: 12px; color: #cfd6f6; }
     footer { text-align: center; font-size: 14px; padding: 24px 16px; color: #cfd6f6; }
+    /* extra：メニュー、記事、お題ずかん（_tools/build.py が入れる） */
+    .nav { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 10px 8px; background: #0b1238; border-bottom: 4px solid var(--ink); }
+    .nav a { background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; padding: 2px 12px; border: 3px solid var(--ink); border-radius: 999px; }
+    .nav a[aria-current] { background: var(--gold); }
+    .crumb, .updated { font-size: 13px; color: #cfd6f6; margin: 0; }
+    .updated { text-align: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 12px 0; }
+    .cards .box { margin: 0; text-decoration: none; display: block; }
+    .cards .box h3 { color: #0068b7; text-decoration: underline; }
+    .zukan { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 10px 0 18px; }
+    .zukan li { background: #fff; color: var(--ink); border: 3px solid var(--ink); border-radius: 12px; text-align: center; font-size: 13px; font-weight: 700; line-height: 1.4; padding: 4px 4px 6px; }
+    .zukan img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .words { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 8px 0; }
+    .words li { background: #fff; color: var(--ink); font-size: 14px; font-weight: 700; padding: 0 10px; border: 3px solid var(--ink); border-radius: 999px; }
+    .tblwrap { overflow-x: auto; margin: 12px 0; }
+    .tbl { width: 100%; border-collapse: collapse; background: #fff; color: var(--ink); font-size: 15px; }
+    .tbl th, .tbl td { border: 3px solid var(--ink); padding: 4px 8px; text-align: center; }
+    .tbl th { background: var(--gold); }
+    .tbl td:first-child, .tbl th:first-child { text-align: left; }
+    h3.sub { font-size: 18px; margin: 20px 0 4px; }
   </style>
 </head>
 <body>
+  <!--nav--><nav class="nav" aria-label="サイトのメニュー"><a href="./" aria-current="page">トップ</a><a href="guide.html">遊び方</a><a href="play.html">場面別のはじめ方</a><a href="tips.html">コツ</a><a href="score.html">採点</a><a href="topics.html">お題ずかん</a><a href="shiritori.html">絵しりとり</a><a href="faq.html">よくある質問</a></nav><!--/nav-->
   <main>
     <img class="icon" src="icon.svg" alt="お絵かき合体のアイコン" width="120" height="120">
     <h1>お絵かき合体</h1>
@@ -64,7 +85,16 @@
     <a class="play" href="oekaki-gattai/">あそぶ</a>
     <img class="shot" src="ogp.png" alt="お絵かき合体の画面" width="1200" height="630">
 
-    <p class="lead"><a href="guide.html">くわしい遊び方・利用説明を見る</a></p>
+    <h2>このサイトで分かること</h2>
+    <div class="cards">
+      <a class="box" href="guide.html"><h3>遊び方</h3><p>ルール、難易度、道具の使い方。はじめての人は、ここから。</p></a>
+      <a class="box" href="play.html"><h3>場面別のはじめ方</h3><p>1人で、1台をみんなで、はなれた友だちと。押すボタンが分かります。</p></a>
+      <a class="box" href="tips.html"><h3>うまく合体させる7つのコツ</h3><p>つなぎめの合わせ方、色の数、ぬる量。点数が上がる描き方。</p></a>
+      <a class="box" href="score.html"><h3>合体スコアのしくみ</h3><p>点数の決まり方を、計算の例つきで、かくさず説明。</p></a>
+      <a class="box" href="topics.html"><h3>お題ずかん（全300こ）</h3><p>ゲームに出るお題を、見本の絵つきで全部のせています。</p></a>
+      <a class="box" href="shiritori.html"><h3>絵しりとりの遊び方</h3><p>絵だけでしりとりをつなぐモード。〇と✕の決まりも。</p></a>
+      <a class="box" href="faq.html"><h3>よくある質問</h3><p>料金、人数、部屋の入り方、絵の保存、安全について。</p></a>
+    </div>
 
     <h2>どんなゲーム？</h2>
     <p>1つのお題を、2〜5人で分けて描きます。たとえばお題が「ネコ」なら、1人は頭、もう1人は体。となりの人の絵は、合体するまで見えません。全員が描き終わると、絵が1枚に合体します。ぴったりつながることもあれば、大きさがちがって、思わず笑ってしまう生き物が生まれることもあります。</p>
@@ -75,9 +105,17 @@
     <div class="box"><h3>3. 合体！</h3><p>全員の絵が1枚になります。つながり・カラフルさ・描きこみ・バランスから「合体スコア」が出ます。90点以上で花火が上がります。できた絵は、画像で保存したり、X でシェアしたりできます。</p></div>
 
     <h2>モード</h2>
-    <div class="box"><h3>お絵かき合体</h3><p>お題を分けて描いて合体する、基本のモードです。難易度は、初級（食べ物・かんたんな形）、中級（動物・身近なもの）、上級（乗り物・建物）、激辛（お手本なし）の4つ。お題は300種類あります。</p></div>
+    <div class="box"><h3>お絵かき合体</h3><p>お題を分けて描いて合体する、基本のモードです。難易度は、初級（食べ物・かんたんな形）、中級（動物・身近なもの）、上級（乗り物・建物）、激辛（お手本なし）の4つ。お題は300種類あり、<a href="topics.html">お題ずかん</a>で全部見られます。</p></div>
     <div class="box"><h3>お絵かき（お題決め）</h3><p>フレンドの部屋で遊べます。くじ引きでえらばれた1人が、好きなお題を決めます。ほかの人が、そのお題を分けて描きます。</p></div>
-    <div class="box"><h3>絵しりとり</h3><p>フレンドの部屋で遊べます。絵でしりとりをします。前の人の絵を見て、つながることばの絵を描きます。答えがつながらなくなるまで、何周でも続きます。最後に、全員の絵と答えをならべて、答え合わせをします。</p></div>
+    <div class="box"><h3>絵しりとり</h3><p>フレンドの部屋で遊べます。絵でしりとりをします。前の人の絵を見て、つながることばの絵を描きます。答えがつながらなくなるまで、何周でも続きます。最後に、全員の絵と答えをならべて、答え合わせをします。くわしくは<a href="shiritori.html">絵しりとりの遊び方</a>へ。</p></div>
+
+    <h2>最近の更新</h2>
+    <ul>
+      <li><b>2026年12月26日</b>：お題ずかん、コツ、採点のしくみ、絵しりとり、場面別のはじめ方、よくある質問のページを追加しました。</li>
+      <li><b>2026年12月16日</b>：お絵かき画面の「1つもどす」ボタンを、押しやすい場所に移しました。</li>
+      <li><b>2026年12月10日</b>：見本の絵の白い部分に、黒いふち線をつけました。</li>
+    </ul>
+    <p>これより前の変更は、<a href="changelog.html">更新履歴</a>にのせています。</p>
 
     <h2>動くかんきょう</h2>
     <p>パソコン、スマートフォン、タブレットのブラウザで遊べます。アプリのインストールは要りません。</p>
@@ -90,7 +128,8 @@
     </aside>
   </main>
   <footer>
-    <a href="./">トップ</a>　|　<a href="guide.html">遊び方</a>　|　<a href="changelog.html">更新履歴</a>　|　<a href="about.html">運営者情報</a>　|　<a href="https://docs.google.com/forms/d/e/1FAIpQLSdoDX-C9-cuBf2ws50zi2YX8eZsr9hhxAOd-TfZ71J2UISrbg/viewform" target="_blank" rel="noopener noreferrer">お問い合わせ</a>　|　<a href="privacy.html">プライバシーポリシー</a>　|　<a href="https://x.com/BG_boldgenesis" target="_blank" rel="noopener noreferrer">X（BG）</a><br>
+    <a href="./">トップ</a>　|　<a href="guide.html">遊び方</a>　|　<a href="play.html">場面別のはじめ方</a>　|　<a href="tips.html">コツ</a>　|　<a href="score.html">採点</a>　|　<a href="topics.html">お題ずかん</a>　|　<a href="shiritori.html">絵しりとり</a>　|　<a href="faq.html">よくある質問</a><br>
+    <a href="changelog.html">更新履歴</a>　|　<a href="about.html">運営者情報</a>　|　<a href="https://docs.google.com/forms/d/e/1FAIpQLSdoDX-C9-cuBf2ws50zi2YX8eZsr9hhxAOd-TfZ71J2UISrbg/viewform" target="_blank" rel="noopener noreferrer">お問い合わせ</a>　|　<a href="privacy.html">プライバシーポリシー</a>　|　<a href="https://x.com/BG_boldgenesis" target="_blank" rel="noopener noreferrer">X（BG）</a><br>
     &copy; 2026 BG All Rights Reserved.
   </footer>
 </body>

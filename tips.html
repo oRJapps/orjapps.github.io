@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a4d">
+  <title>うまく合体させる7つのコツ｜お絵かき合体</title>
+  <meta name="description" content="お絵かき合体で高い点を出すコツ。つなぎめの合わせ方、色の数、ぬる量など、採点のしくみをもとに説明します。">
+  <link rel="canonical" href="https://orjapps.github.io/tips.html">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="うまく合体させる7つのコツ｜お絵かき合体">
+  <meta property="og:description" content="お絵かき合体で高い点を出すコツ。つなぎめの合わせ方、色の数、ぬる量など、採点のしくみをもとに説明します。">
+  <meta property="og:image" content="https://orjapps.github.io/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8338438534448459"
+     crossorigin="anonymous"></script>
+  <style>
+    :root { --ink: #1a1f3c; --gold: #ffc928; --pink: #ff5d8f; --sky: #3ec5ff; --green: #3ddc84; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101a4d; color: #fff; font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif; font-weight: 500; line-height: 1.8; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 40px; }
+    h1 { font-family: "Mochiy Pop One", sans-serif; font-weight: 400; font-size: clamp(30px, 9vw, 56px); text-align: center; margin: 12px 0 4px; color: var(--gold); text-shadow: 0 4px 0 var(--ink); }
+    h2 { font-family: "Mochiy Pop One", sans-serif; font-weight: 400; font-size: 22px; color: var(--gold); margin: 32px 0 8px; }
+    p, li { font-size: 16px; }
+    a { color: var(--sky); }
+    .lead { text-align: center; font-size: 18px; font-weight: 700; }
+    .icon { display: block; width: 120px; height: 120px; margin: 0 auto; }
+    .play { display: block; width: fit-content; margin: 20px auto; padding: 14px 36px; background: var(--gold); color: var(--ink); font-family: "Mochiy Pop One", sans-serif; font-size: 24px; text-decoration: none; border: 4px solid var(--ink); border-radius: 18px; box-shadow: 0 6px 0 var(--ink); }
+    .box { background: #fff; color: var(--ink); border: 4px solid var(--ink); border-radius: 16px; padding: 12px 18px; margin: 12px 0; }
+    .box h3 { margin: 4px 0; font-size: 18px; }
+    .box p { margin: 4px 0; }
+    .shot { display: block; width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 16px; margin: 16px 0; }
+    .hero { background: #1b2a6b; border: 4px solid var(--ink); border-radius: 20px; padding: 14px 12px 16px; margin: 12px 0 8px; text-align: center; }
+    .hero h1 { font-size: clamp(18px, 5.1vw, 38px); margin: 4px 0; }
+    .hero .site { font-family: "Mochiy Pop One", sans-serif; font-size: 16px; margin: 0; }
+    .hero .lead { font-size: 15px; margin: 0 0 10px; }
+    .game { display: block; width: 100%; max-width: 430px; height: min(84vh, 780px); min-height: 520px; margin: 0 auto; border: 4px solid var(--ink); border-radius: 18px; background: #101a4d; }
+    .full { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 20px; background: #fff; color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; border: 3px solid var(--ink); border-radius: 14px; box-shadow: 0 4px 0 var(--ink); }
+    .tag { display: inline-block; background: var(--gold); color: var(--ink); font-size: 13px; font-weight: 700; padding: 0 12px; border-radius: 999px; }
+    .box ul, .box ol { margin: 4px 0; padding-left: 22px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0; padding: 0; list-style: none; }
+    .toc a { display: block; background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; padding: 2px 12px; border: 3px solid var(--ink); border-radius: 999px; }
+    .ad { margin: 28px 0 0; text-align: center; }
+    .ad iframe { display: block; margin: 0 auto; border: 0; }
+    .ad[hidden] { display: none; }
+    .ad small { display: block; font-size: 12px; color: #cfd6f6; }
+    footer { text-align: center; font-size: 14px; padding: 24px 16px; color: #cfd6f6; }
+    /* extra：メニュー、記事、お題ずかん（_tools/build.py が入れる） */
+    .nav { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 10px 8px; background: #0b1238; border-bottom: 4px solid var(--ink); }
+    .nav a { background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; padding: 2px 12px; border: 3px solid var(--ink); border-radius: 999px; }
+    .nav a[aria-current] { background: var(--gold); }
+    .crumb, .updated { font-size: 13px; color: #cfd6f6; margin: 0; }
+    .updated { text-align: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 12px 0; }
+    .cards .box { margin: 0; text-decoration: none; display: block; }
+    .cards .box h3 { color: #0068b7; text-decoration: underline; }
+    .zukan { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 10px 0 18px; }
+    .zukan li { background: #fff; color: var(--ink); border: 3px solid var(--ink); border-radius: 12px; text-align: center; font-size: 13px; font-weight: 700; line-height: 1.4; padding: 4px 4px 6px; }
+    .zukan img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .words { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 8px 0; }
+    .words li { background: #fff; color: var(--ink); font-size: 14px; font-weight: 700; padding: 0 10px; border: 3px solid var(--ink); border-radius: 999px; }
+    .tblwrap { overflow-x: auto; margin: 12px 0; }
+    .tbl { width: 100%; border-collapse: collapse; background: #fff; color: var(--ink); font-size: 15px; }
+    .tbl th, .tbl td { border: 3px solid var(--ink); padding: 4px 8px; text-align: center; }
+    .tbl th { background: var(--gold); }
+    .tbl td:first-child, .tbl th:first-child { text-align: left; }
+    h3.sub { font-size: 18px; margin: 20px 0 4px; }
+  </style>
+</head>
+<body>
+  <!--nav--><nav class="nav" aria-label="サイトのメニュー"><a href="./">トップ</a><a href="guide.html">遊び方</a><a href="play.html">場面別のはじめ方</a><a href="tips.html" aria-current="page">コツ</a><a href="score.html">採点</a><a href="topics.html">お題ずかん</a><a href="shiritori.html">絵しりとり</a><a href="faq.html">よくある質問</a></nav><!--/nav-->
+  <main>
+    <p class="crumb"><a href="./">トップ</a> ＞ うまく合体させる7つのコツ</p>
+    <h1>うまく合体させる7つのコツ</h1>
+    <p class="lead">となりの絵が見えないのに、どうすればつながるのか。<br>採点のしくみをもとに、点数が上がる描き方をまとめました。</p>
+    <p class="updated">更新日：2026年12月26日</p>
+    <ul class="toc"><li><a href="#seam">つなぎめ</a></li><li><a href="#color">色とぬり方</a></li><li><a href="#level">難易度</a></li><li><a href="#team">声かけ</a></li><li><a href="#miss">よくある失敗</a></li></ul>
+
+    <h2><span class="tag">はじめに</span><br>点数は、絵のうまさでは決まらない</h2>
+    <p>合体スコアは、「つながり」「カラフルさ」「描きこみ」「バランス」の4つから出ます。見本の絵に似ているかどうかは、点数に入りません。だから、絵が苦手な人でも、コツを知っていれば高い点が出せます。4つの中身は、<a href="score.html">採点のしくみ</a>でくわしく説明しています。</p>
+
+    <h2 id="seam"><span class="tag">つなぎめ</span><br>となりの絵とつなげるコツ</h2>
+    <div class="box"><h3>コツ1　金色の点線まで、絵をのばす</h3><p>描く画面の金色の点線が、となりの絵とのつなぎめです。「つながり」の点は、点線のすぐ両がわに、両方の絵があるかどうかで決まります。</p><p>線が点線の少し手前で止まっていると、となりの人が正しい場所に描いていても、つながったと数えられません。点線にふれるまで、しっかり描きましょう。</p></div>
+    <div class="box"><h3>コツ2　2つの〇に、絵のはしを合わせる</h3><p>点線の上には、〇が2つ出ます。〇は「見本の絵が、つなぎめを通る場所」の目安で、全員の画面の同じ場所に出ます。</p><p>たとえば動物の体なら、体の幅を〇と〇の間に合わせます。全員がこうすると、合体したときに、体の太さがそろいます。</p></div>
+    <div class="box"><h3>コツ3　向きをそろえる</h3><p>動物のお題には、「正面」「左向き」「上から見た形」のどれかが、お題といっしょに出ます。見本の絵と同じ向きです。</p><p>左向きなら、頭が左で、しっぽが右です。1人だけ右向きに描くと、頭が2つある生き物になります。それも面白いのですが、点数をねらうなら、向きを守りましょう。</p></div>
+
+    <h2 id="color"><span class="tag">色とぬり方</span><br>色と、ぬる量のコツ</h2>
+    <div class="box"><h3>コツ4　色は3色以上つかう</h3><p>「カラフルさ」は、使った色の種類が3つ以上で高くなります。ただし、ほんの少しだけ使った色は数えません。絵の中で、ある程度の広さをしめる色だけを数えます。</p><p>黒い線だけで描くと、色は1種類です。ぬりつぶしを使って、体・もよう・小物に、ちがう色をのせましょう。あざやかな色のほうが、少し高くなります。</p></div>
+    <div class="box"><h3>コツ5　ぬる量は、紙の15〜40%をめやすに</h3><p>「描きこみ」は、紙の広さに対して、絵がしめる割合で決まります。15〜40%のときが満点です。</p><p>線だけの絵は、15%に届かないことがよくあります。体の中をぬりつぶすと、すぐに届きます。反対に、紙を全部ぬってしまうと、点は半分まで下がります。</p></div>
+    <div class="box"><h3>コツ6　絵は、紙のまんなかに大きく</h3><p>「バランス」は、合体した絵の全体が、紙の中心に集まっているほど高くなります。はしに小さく描くと、下がります。</p><p>自分のパートいっぱいに、大きく描きましょう。大きく描くと、つなぎめにも届きやすくなります。</p></div>
+
+    <h2 id="level"><span class="tag">難易度</span><br>難易度で、ねらいを変える</h2>
+    <div class="box"><h3>コツ7　難易度ごとの重みを知っておく</h3><p>4つの点をどのくらい重く見るかは、難易度で変わります。</p></div>
+    <div class="tblwrap"><table class="tbl">
+      <tr><th>難易度</th><th>つながり</th><th>カラフルさ</th><th>描きこみ</th><th>バランス</th></tr>
+      <tr><td>初級</td><td>20%</td><td>20%</td><td>30%</td><td>30%</td></tr>
+      <tr><td>中級</td><td>35%</td><td>25%</td><td>20%</td><td>20%</td></tr>
+      <tr><td>上級</td><td>50%</td><td>20%</td><td>15%</td><td>15%</td></tr>
+      <tr><td>激辛</td><td>30%</td><td>10%</td><td>30%</td><td>30%</td></tr>
+    </table></div>
+    <ul>
+      <li><b>初級</b>：描きこみとバランスが合わせて60%。大きく、しっかりぬれば、高い点になります。</li>
+      <li><b>中級</b>：つながりが35%でいちばん重く、カラフルさも25%あります。</li>
+      <li><b>上級</b>：つながりが半分です。つなぎめを合わせることに、時間を使いましょう。</li>
+      <li><b>激辛</b>：お手本が出ません。カラフルさは10%だけなので、色よりも、大きさとぬる量を大切にします。</li>
+    </ul>
+
+    <h2 id="team"><span class="tag">声かけ</span><br>いっしょに遊ぶ人と、決めておくとよいこと</h2>
+    <p>同じ部屋や通話で遊ぶときは、描く前に、ひとことだけ決めておくと合いやすくなります。次のような決め方がおすすめです。</p>
+    <ul>
+      <li>「〇と〇の間いっぱいに、体を描こう」</li>
+      <li>「体の色は、見本と同じ色にしよう」</li>
+      <li>「ペンは『太』で描こう」</li>
+    </ul>
+    <p>絵の中身を全部話してしまうと、合体したときのおどろきがなくなります。決めるのは、大きさと色くらいにしておくのが、いちばん楽しめます。</p>
+
+    <h2 id="miss"><span class="tag">よくある失敗</span><br>点数が下がりやすい描き方</h2>
+    <ul>
+      <li><b>小さく描く</b>：つなぎめに届かず、ぬる量も足りなくなります。</li>
+      <li><b>点線の手前で止める</b>：つながりの点が入りません。</li>
+      <li><b>黒い線だけで描く</b>：カラフルさと描きこみが、両方下がります。</li>
+      <li><b>時間を使い切れない</b>：描く時間は180秒です。「できた！」を押さなくても、時間が切れると、そのときの絵で合体します。先に形を描いて、あとから色をぬると、間に合いやすくなります。</li>
+    </ul>
+    <p>お題にどんなものが出るかは、<a href="topics.html">お題ずかん</a>で見られます。</p>
+    <a class="play" href="oekaki-gattai/">あそぶ</a>
+  </main>
+  <footer>
+    <a href="./">トップ</a>　|　<a href="guide.html">遊び方</a>　|　<a href="play.html">場面別のはじめ方</a>　|　<a href="tips.html">コツ</a>　|　<a href="score.html">採点</a>　|　<a href="topics.html">お題ずかん</a>　|　<a href="shiritori.html">絵しりとり</a>　|　<a href="faq.html">よくある質問</a><br>
+    <a href="changelog.html">更新履歴</a>　|　<a href="about.html">運営者情報</a>　|　<a href="https://docs.google.com/forms/d/e/1FAIpQLSdoDX-C9-cuBf2ws50zi2YX8eZsr9hhxAOd-TfZ71J2UISrbg/viewform" target="_blank" rel="noopener noreferrer">お問い合わせ</a>　|　<a href="privacy.html">プライバシーポリシー</a>　|　<a href="https://x.com/BG_boldgenesis" target="_blank" rel="noopener noreferrer">X（BG）</a><br>
+    &copy; 2026 BG All Rights Reserved.
+  </footer>
+</body>
+</html>

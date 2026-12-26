@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a4d">
+  <title>場面別のはじめ方｜お絵かき合体</title>
+  <meta name="description" content="1人で、家族で1台を回して、はなれた友だちと。お絵かき合体を、遊ぶ場面ごとにどう始めるかをまとめました。">
+  <link rel="canonical" href="https://orjapps.github.io/play.html">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="場面別のはじめ方｜お絵かき合体">
+  <meta property="og:description" content="1人で、家族で1台を回して、はなれた友だちと。お絵かき合体を、遊ぶ場面ごとにどう始めるかをまとめました。">
+  <meta property="og:image" content="https://orjapps.github.io/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8338438534448459"
+     crossorigin="anonymous"></script>
+  <style>
+    :root { --ink: #1a1f3c; --gold: #ffc928; --pink: #ff5d8f; --sky: #3ec5ff; --green: #3ddc84; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101a4d; color: #fff; font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif; font-weight: 500; line-height: 1.8; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 40px; }
+    h1 { font-family: "Mochiy Pop One", sans-serif; font-weight: 400; font-size: clamp(30px, 9vw, 56px); text-align: center; margin: 12px 0 4px; color: var(--gold); text-shadow: 0 4px 0 var(--ink); }
+    h2 { font-family: "Mochiy Pop One", sans-serif; font-weight: 400; font-size: 22px; color: var(--gold); margin: 32px 0 8px; }
+    p, li { font-size: 16px; }
+    a { color: var(--sky); }
+    .lead { text-align: center; font-size: 18px; font-weight: 700; }
+    .icon { display: block; width: 120px; height: 120px; margin: 0 auto; }
+    .play { display: block; width: fit-content; margin: 20px auto; padding: 14px 36px; background: var(--gold); color: var(--ink); font-family: "Mochiy Pop One", sans-serif; font-size: 24px; text-decoration: none; border: 4px solid var(--ink); border-radius: 18px; box-shadow: 0 6px 0 var(--ink); }
+    .box { background: #fff; color: var(--ink); border: 4px solid var(--ink); border-radius: 16px; padding: 12px 18px; margin: 12px 0; }
+    .box h3 { margin: 4px 0; font-size: 18px; }
+    .box p { margin: 4px 0; }
+    .shot { display: block; width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 16px; margin: 16px 0; }
+    .hero { background: #1b2a6b; border: 4px solid var(--ink); border-radius: 20px; padding: 14px 12px 16px; margin: 12px 0 8px; text-align: center; }
+    .hero h1 { font-size: clamp(18px, 5.1vw, 38px); margin: 4px 0; }
+    .hero .site { font-family: "Mochiy Pop One", sans-serif; font-size: 16px; margin: 0; }
+    .hero .lead { font-size: 15px; margin: 0 0 10px; }
+    .game { display: block; width: 100%; max-width: 430px; height: min(84vh, 780px); min-height: 520px; margin: 0 auto; border: 4px solid var(--ink); border-radius: 18px; background: #101a4d; }
+    .full { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 20px; background: #fff; color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; border: 3px solid var(--ink); border-radius: 14px; box-shadow: 0 4px 0 var(--ink); }
+    .tag { display: inline-block; background: var(--gold); color: var(--ink); font-size: 13px; font-weight: 700; padding: 0 12px; border-radius: 999px; }
+    .box ul, .box ol { margin: 4px 0; padding-left: 22px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0; padding: 0; list-style: none; }
+    .toc a { display: block; background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; padding: 2px 12px; border: 3px solid var(--ink); border-radius: 999px; }
+    .ad { margin: 28px 0 0; text-align: center; }
+    .ad iframe { display: block; margin: 0 auto; border: 0; }
+    .ad[hidden] { display: none; }
+    .ad small { display: block; font-size: 12px; color: #cfd6f6; }
+    footer { text-align: center; font-size: 14px; padding: 24px 16px; color: #cfd6f6; }
+    /* extra：メニュー、記事、お題ずかん（_tools/build.py が入れる） */
+    .nav { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 10px 8px; background: #0b1238; border-bottom: 4px solid var(--ink); }
+    .nav a { background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; padding: 2px 12px; border: 3px solid var(--ink); border-radius: 999px; }
+    .nav a[aria-current] { background: var(--gold); }
+    .crumb, .updated { font-size: 13px; color: #cfd6f6; margin: 0; }
+    .updated { text-align: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 12px 0; }
+    .cards .box { margin: 0; text-decoration: none; display: block; }
+    .cards .box h3 { color: #0068b7; text-decoration: underline; }
+    .zukan { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 10px 0 18px; }
+    .zukan li { background: #fff; color: var(--ink); border: 3px solid var(--ink); border-radius: 12px; text-align: center; font-size: 13px; font-weight: 700; line-height: 1.4; padding: 4px 4px 6px; }
+    .zukan img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .words { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 8px 0; }
+    .words li { background: #fff; color: var(--ink); font-size: 14px; font-weight: 700; padding: 0 10px; border: 3px solid var(--ink); border-radius: 999px; }
+    .tblwrap { overflow-x: auto; margin: 12px 0; }
+    .tbl { width: 100%; border-collapse: collapse; background: #fff; color: var(--ink); font-size: 15px; }
+    .tbl th, .tbl td { border: 3px solid var(--ink); padding: 4px 8px; text-align: center; }
+    .tbl th { background: var(--gold); }
+    .tbl td:first-child, .tbl th:first-child { text-align: left; }
+    h3.sub { font-size: 18px; margin: 20px 0 4px; }
+  </style>
+</head>
+<body>
+  <!--nav--><nav class="nav" aria-label="サイトのメニュー"><a href="./">トップ</a><a href="guide.html">遊び方</a><a href="play.html" aria-current="page">場面別のはじめ方</a><a href="tips.html">コツ</a><a href="score.html">採点</a><a href="topics.html">お題ずかん</a><a href="shiritori.html">絵しりとり</a><a href="faq.html">よくある質問</a></nav><!--/nav-->
+  <main>
+    <p class="crumb"><a href="./">トップ</a> ＞ 場面別のはじめ方</p>
+    <h1>場面別のはじめ方</h1>
+    <p class="lead">1人で、家族で、はなれた友だちと。<br>遊ぶ場面ごとに、どのボタンから始めればよいかをまとめました。</p>
+    <p class="updated">更新日：2026年12月26日</p>
+    <ul class="toc"><li><a href="#solo">1人で</a></li><li><a href="#one">1台をみんなで</a></li><li><a href="#friend">友だちと</a></li><li><a href="#match">対戦</a></li><li><a href="#level">難易度のえらび方</a></li></ul>
+
+    <h2><span class="tag">えらび方</span><br>まず、ここから</h2>
+    <div class="tblwrap"><table class="tbl">
+      <tr><th>遊ぶ場面</th><th>押すボタン</th></tr>
+      <tr><td>1人で、今すぐ遊びたい</td><td>シングル</td></tr>
+      <tr><td>同じ場所にいる人と、1台で遊びたい</td><td>みんなで</td></tr>
+      <tr><td>友だちや家族と、それぞれの機械で遊びたい</td><td>フレンド</td></tr>
+      <tr><td>知らない人と遊びたい</td><td>対戦</td></tr>
+    </table></div>
+
+    <h2 id="solo"><span class="tag">1人で</span><br>シングル：CPUと合体する</h2>
+    <p>絵を2つに分けて、片方をあなたが、もう片方をCPUが描きます。どちらを描くかは、くじ引きです。CPUは、見本の絵をそのまま描くので、あなたの絵がどれだけ合っていたかが、はっきり分かります。</p>
+    <p>人を待たずに始められるので、ルールをおぼえるときや、つなぎめを合わせる練習に向いています。</p>
+
+    <h2 id="one"><span class="tag">1台をみんなで</span><br>みんなで：1台を順番に回す</h2>
+    <ol>
+      <li>「みんなで」を押して、難易度と人数（2〜5人）を決める。</li>
+      <li>1人目が、自分のパートを描く。</li>
+      <li>描き終わったら、次の人に機械をわたす。わたす画面では、お題のほかは何も見えない。</li>
+      <li>次の人が「じゅんびOK」を押して、自分のパートを描く。</li>
+      <li>全員が描いたら、合体する。</li>
+    </ol>
+    <p>通信を使わないので、部屋を作る手間がありません。ほかの人が描いている間は、画面を見ないのが決まりです。</p>
+
+    <h2 id="friend"><span class="tag">友だちと</span><br>フレンド：カギで集まる</h2>
+    <div class="box"><h3>部屋を作る人</h3><ul><li>「フレンド」→「部屋を作る」を押す。</li><li>モードをえらぶ（お絵かき合体、お絵かき（お題決め）、絵しりとり）。</li><li>人数と、4けたのカギを決める。「おまかせ」を押すと、カギを自動で決められる。</li><li>部屋の画面で、カギをコピーして、友だちに教える。</li></ul></div>
+    <div class="box"><h3>部屋に入る人</h3><ul><li>「フレンド」→「カギを入力」を押す。</li><li>教えてもらった4けたのカギを入れる。</li></ul></div>
+    <div class="box"><h3>そろったら</h3><p>全員が「準備OK」を押すと始まります。終わったあと「もう一回」を押すと、同じ部屋のまま、次のお題で遊べます。</p></div>
+    <p>3人以上なら、1人がお題を決める「お絵かき（お題決め）」も遊べます。絵でしりとりをする「絵しりとり」は、<a href="shiritori.html">別のページ</a>でくわしく説明しています。</p>
+
+    <h2 id="match"><span class="tag">対戦</span><br>対戦：同じ条件の人と、同じ部屋に入る</h2>
+    <p>難易度と人数をえらぶと、同じ難易度・同じ人数をえらんだ人と、同じ部屋になります。「対戦」という名前ですが、勝ち負けはありません。部屋の全員で、1つの絵と1つの点数を作ります。</p>
+    <p>同じ条件の人がいないときは、新しい部屋ができて、ほかの人が入るのを待ちます。すぐに遊びたいときは、シングルがおすすめです。</p>
+
+    <h2 id="level"><span class="tag">難易度のえらび方</span><br>どの難易度から始める？</h2>
+    <div class="tblwrap"><table class="tbl">
+      <tr><th>難易度</th><th>お題</th><th>お手本</th></tr>
+      <tr><td>初級</td><td>食べ物・かんたんな形</td><td>描いている間も出ている</td></tr>
+      <tr><td>中級</td><td>動物・身近なもの</td><td>最初の2秒だけ、影で出る</td></tr>
+      <tr><td>上級</td><td>乗り物・建物など</td><td>最初の2秒だけ、影で出る</td></tr>
+      <tr><td>激辛</td><td>上級と同じ</td><td>出ない</td></tr>
+    </table></div>
+    <p>はじめての人や、小さなお子さまといっしょのときは、初級がおすすめです。お手本を見ながら描けるので、何を描けばよいかで迷いません。慣れてきたら、中級に進みましょう。</p>
+    <p>2人で遊ぶときは、難易度が上がると、絵をななめに分けることが増えます。3人以上のときは、上下か左右に分かれます。横に長いお題（電車、ワニなど）は、左右に分かれます。</p>
+    <p>どんなお題が出るかは<a href="topics.html">お題ずかん</a>、点数の上げ方は<a href="tips.html">7つのコツ</a>をご覧ください。</p>
+    <a class="play" href="oekaki-gattai/">あそぶ</a>
+  </main>
+  <footer>
+    <a href="./">トップ</a>　|　<a href="guide.html">遊び方</a>　|　<a href="play.html">場面別のはじめ方</a>　|　<a href="tips.html">コツ</a>　|　<a href="score.html">採点</a>　|　<a href="topics.html">お題ずかん</a>　|　<a href="shiritori.html">絵しりとり</a>　|　<a href="faq.html">よくある質問</a><br>
+    <a href="changelog.html">更新履歴</a>　|　<a href="about.html">運営者情報</a>　|　<a href="https://docs.google.com/forms/d/e/1FAIpQLSdoDX-C9-cuBf2ws50zi2YX8eZsr9hhxAOd-TfZ71J2UISrbg/viewform" target="_blank" rel="noopener noreferrer">お問い合わせ</a>　|　<a href="privacy.html">プライバシーポリシー</a>　|　<a href="https://x.com/BG_boldgenesis" target="_blank" rel="noopener noreferrer">X（BG）</a><br>
+    &copy; 2026 BG All Rights Reserved.
+  </footer>
+</body>
+</html>
